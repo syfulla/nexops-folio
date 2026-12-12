@@ -1,5 +1,5 @@
 import type { PortfolioConfig } from "@/config/types";
-import { resolveExperienceValue } from "@/lib/experience";
+import { ExperienceValue } from "./ExperienceValue";
 
 interface AboutProps {
   config: PortfolioConfig;
@@ -24,26 +24,26 @@ export function About({ config }: AboutProps) {
         </div>
 
         <div className="grid grid-cols-3 gap-3 md:grid-cols-1">
-          {about.highlights.map((item) => {
-            const displayValue =
-              item.label.toLowerCase() === "experience"
-                ? resolveExperienceValue(item.value, experience.items)
-                : item.value;
-
-            return (
-              <div
-                key={item.label}
-                className="rounded-xl border border-border bg-surface p-4"
-              >
-                <p className="text-xs font-medium uppercase tracking-wider text-muted">
-                  {item.label}
-                </p>
-                <p className="mt-1 font-mono text-lg font-semibold text-foreground">
-                  {displayValue}
-                </p>
-              </div>
-            );
-          })}
+          {about.highlights.map((item) => (
+            <div
+              key={item.label}
+              className="rounded-xl border border-border bg-surface p-4"
+            >
+              <p className="text-xs font-medium uppercase tracking-wider text-muted">
+                {item.label}
+              </p>
+              <p className="mt-1 font-mono text-lg font-semibold text-foreground">
+                {item.label.toLowerCase() === "experience" ? (
+                  <ExperienceValue
+                    configuredValue={item.value}
+                    items={experience.items}
+                  />
+                ) : (
+                  item.value
+                )}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
