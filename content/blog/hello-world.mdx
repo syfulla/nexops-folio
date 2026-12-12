@@ -1,0 +1,21 @@
+---
+title: "Building a Configurable Developer Portfolio with Next.js"
+date: "2026-12-12"
+summary: "How nexops-folio separates site configuration from layout components using TypeScript and MDX."
+tags: ["Next.js", "TypeScript", "MDX"]
+published: true
+---
+
+Most developer portfolios start simple and quickly become hard to update when personal details, projects, and styles are scattered across dozens of JSX files.
+
+## One Config File for Everything
+
+In **nexops-folio**, structured content lives in `config/portfolio.ts`:
+
+- **Section order and visibility:** Toggle sections on or off in one array.
+- **Theme & accent color:** Switch between `emerald`, `blue`, `violet`, `amber`, `rose`, or a custom hex pair.
+- **Profile, experience, projects, and skills:** Fully typed so your editor catches mistakes before you deploy.
+
+## Writing Articles with MDX
+
+Long-form posts live in `content/blog/*.mdx`. Add a new `.mdx` file with frontmatter (`title`, `date`, `summary`, `tags`) and it appears automatically on the home page preview and `/blog`.
