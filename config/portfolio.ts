@@ -6,12 +6,12 @@ import type { PortfolioConfig } from "./types";
  */
 export const portfolioConfig: PortfolioConfig = {
   site: {
-    title: "NexOps Folio — Software & Platform Engineer",
+    title: "Shaik Syfulla (Syf) — Senior Software Engineer",
     description:
-      "Minimal, configurable developer portfolio built with Next.js, TypeScript, and Tailwind CSS.",
+      "Senior Software Engineer building high-performance, scalable e-commerce and web applications with Next.js and React.",
     brandText: "nexops.dev",
     authorName: "Shaik Syfulla",
-    footerText: "Built with Next.js & configurable via config/portfolio.ts",
+    footerText: "Senior Software Engineer · Chennai, India",
   },
   theme: {
     defaultMode: "system",
@@ -38,11 +38,11 @@ export const portfolioConfig: PortfolioConfig = {
     greeting: "Hi, I'm",
     name: "Shaik Syfulla",
     preferredName: "Syf",
-    role: "Full-Stack & Platform Engineer",
+    role: "Senior Software Engineer",
     tagline:
-      "I design reliable cloud infrastructure, developer tooling, and fast, accessible web applications.",
+      "Building high-performance, scalable e-commerce applications with Next.js and React—specializing in server-side rendering (SSR), SEO, and performance optimization.",
     availability: {
-      label: "Open to new opportunities",
+      label: "Chennai, India · Open to Relocate",
       available: true,
     },
     primaryCta: {
@@ -57,13 +57,14 @@ export const portfolioConfig: PortfolioConfig = {
   about: {
     heading: "About",
     paragraphs: [
-      "I'm a software engineer focused on bridging product engineering and cloud operations. Over the past several years I've built observability dashboards, CI/CD automation, and TypeScript web apps.",
-      "I care deeply about clean architecture, fast feedback loops, and documentation that respects the reader's time.",
+      "I'm a Senior Software Engineer specializing in building high-performance, scalable e-commerce and analytics applications with Next.js and React.",
+      "My work focuses on server-side rendering (SSR), SEO, Core Web Vitals, WCAG accessibility, internationalization (i18n), and scalable Nx monorepo design systems.",
+      "Recognized across 8 consecutive release cycles at Ford, awarded Innovative & Spirit of Latent View at LatentView Analytics, active in the EddieHub open-source community, and recognized as LinkedIn's Top Voice for Critical Thinking.",
     ],
     highlights: [
-      { label: "Experience", value: "5+ Years" },
-      { label: "Projects Shipped", value: "20+" },
-      { label: "Focus", value: "Web & DevOps" },
+      { label: "Experience", value: "4+ Years" },
+      { label: "Focus", value: "Next.js & SSR" },
+      { label: "Location", value: "Chennai, IN" },
     ],
   },
   experience: {
@@ -71,24 +72,36 @@ export const portfolioConfig: PortfolioConfig = {
     items: [
       {
         type: "work",
-        role: "Senior Software Engineer",
-        organization: "Ford Motors",
+        role: "Software Engineer I",
+        organization: "Ford Motor Private Limited",
         period: "Apr 2024 — Present",
         startDate: "2024-04",
         location: "Chennai, India",
         summary:
-          "Building scalable software systems, platform tooling, and modern web applications.",
+          "Built and scaled a Next.js-based e-commerce platform powering 4 production applications across North American markets (en-US, en-CA, fr-CA).",
+        highlights: [
+          "Owned end-to-end design and development of a high-traffic product search system with optimized rendering and data-fetching strategies.",
+          "Improved page load time by ~1 second and increased Lighthouse score by 32 points via SSR and performance optimizations.",
+          "Developed multilingual, accessible applications using i18n and WCAG standards; led Canada region delivery with constrained resources.",
+          "Introduced Zustand for session-scoped state management and contributed design tokens to a scalable Nx monorepo.",
+        ],
       },
       {
         type: "work",
-        role: "Software Engineer",
-        organization: "LatentView Analytics",
-        period: "Jul 2021 — Aug 2024",
+        role: "Software Developer",
+        organization: "Latent View Analytics",
+        period: "Jul 2021 — Mar 2024",
         startDate: "2021-07",
-        endDate: "2024-08",
+        endDate: "2024-03",
         location: "Chennai, India",
         summary:
-          "Developed data-driven analytics applications, APIs, and frontend interfaces.",
+          "Delivered end-to-end frontend features independently across analytics, geolocation, and chatbot applications.",
+        highlights: [
+          "Improved application performance by up to 50% through rendering and state optimizations, and delivered a POC in 14 days.",
+          "Migrated 40% of the codebase to TypeScript with Material-UI and achieved 80% test coverage using TDD with React Testing Library.",
+          "Built 4 core modules for a geolocation dashboard (30% faster via Web Workers) and reduced API load by 30% with caching.",
+          "Awarded Innovative by HR (out of 30 members) and won the organization-wide Spirit of Latent View team award.",
+        ],
       },
       {
         type: "education",
@@ -147,21 +160,43 @@ export const portfolioConfig: PortfolioConfig = {
       {
         name: "Frontend",
         items: [
-          "JavaScript",
-          "TypeScript",
           "React",
           "Next.js",
+          "TypeScript",
+          "JavaScript",
           "Tailwind CSS",
-          "HTML/CSS",
+          "HTML",
+          "CSS",
         ],
       },
       {
-        name: "Backend & Data",
-        items: ["Node.js", "PostgreSQL", "Redis", "REST & GraphQL"],
+        name: "State, Testing & Performance",
+        items: [
+          "Zustand",
+          "Redux Toolkit",
+          "React Context",
+          "Jest",
+          "React Testing Library",
+          "Playwright",
+          "Lighthouse",
+        ],
       },
       {
-        name: "Infrastructure & Ops",
-        items: ["Docker", "Kubernetes", "Nginx", "GitHub Actions", "Linux"],
+        name: "Backend, Architecture & Cloud",
+        items: [
+          "Node.js",
+          "Express",
+          "Python",
+          "Nx Monorepo",
+          "WCAG & i18n",
+          "Docker",
+          "Kubernetes",
+          "Nginx",
+          "Linux",
+          "AWS (Lambda, S3)",
+          "GCP",
+          "GitHub Actions",
+        ],
       },
     ],
   },
@@ -173,9 +208,9 @@ export const portfolioConfig: PortfolioConfig = {
   contact: {
     heading: "Contact",
     subheading:
-      "Have a project in mind, or just want to say hello? Reach out anytime.",
-    email: "hello@example.com",
-    location: "Remote / Worldwide",
+      "Have a project or role in mind, or just want to say hello? Reach out anytime.",
+    email: "shaiksyfulla1999@gmail.com",
+    location: "Chennai, India (Open to Relocate)",
     socials: [
       {
         platform: "github",
@@ -190,7 +225,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         platform: "email",
         label: "Email",
-        href: "mailto:hello@example.com",
+        href: "mailto:shaiksyfulla1999@gmail.com",
       },
     ],
   },
